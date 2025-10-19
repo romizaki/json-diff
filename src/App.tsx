@@ -5,15 +5,15 @@ import { DiffEditor } from './components/DiffEditor';
 import { compareJSON } from './utils/diffUtils';
 
 const defaultLeft = `{
-  "name": "John",
+  "name": "greedymons",
   "age": 30,
-  "city": "New York"
+  "city": "Surabaya"
 }`;
 
 const defaultRight = `{
-  "Name": "John",
+  "Name": "greedymons",
   "age": 30,
-  "location": "New York"
+  "location": "Surabaya"
 }`;
 
 function App() {
