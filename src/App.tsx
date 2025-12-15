@@ -5,13 +5,13 @@ import { DiffEditor } from './components/DiffEditor';
 import { compareJSON } from './utils/diffUtils';
 
 const defaultLeft = `{
-  "name": "greedymons",
+  "name": "romizaki",
   "age": 30,
   "city": "Surabaya"
 }`;
 
 const defaultRight = `{
-  "Name": "greedymons",
+  "Name": "romizaki",
   "age": 30,
   "location": "Surabaya"
 }`;
